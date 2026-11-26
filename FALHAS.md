@@ -2,5 +2,5 @@
 
 Uma linha por falha. Mais recente no topo.
 
-| data | o que quebrou | menor correção | prompt \| infra |
+| data | o que quebrou | menor correçêo | prompt \| infra |
 |---|---|---|---|
