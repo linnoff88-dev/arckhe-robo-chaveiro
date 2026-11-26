@@ -79,7 +79,7 @@ implementações trocáveis, escolhida em `segredos.h`. Tela, botêo, som e bate
 ```
                      ┌── B: servidor de casa (padrêo) ──────────────────────────────┐
  chaveiro ──Wi-Fi──▶ │ robo-cores3-lite/servidor, porta 8770                        │
- tela, botêo,        │ Whisper (inemavox) → claude -p (assinatura) → Chatterbox     │
+ tela, botêo,        │ Whisper (ARCKHÉvox) → claude -p (assinatura) → Chatterbox     │
  mic, falante,       └──────────────────────────────────────────────────────────────┘
  bateria   │
            ├──Wi-Fi──▶ A1: direto no OpenRouter (chave própria do chaveiro, com teto de crédito)
@@ -104,7 +104,7 @@ botêo é apertado, para os modelos subirem enquanto a pessoa fala. `/v1/foto` n
 
 ```
 chaveiro ──Wi-Fi──▶ servidor do robo-cores3-lite, porta 8770
-                      Whisper (inemavox) → claude -p (assinatura, sem ferramentas) → Chatterbox
+                      Whisper (ARCKHÉvox) → claude -p (assinatura, sem ferramentas) → Chatterbox
 ```
 
 ### 4.2 Cérebro A1: direto no OpenRouter
@@ -214,7 +214,7 @@ gravando a tensêo a cada minuto. Dessa curva saem os três degraus:
 | Dormindo | ~5% restante | Diz tchau, desliga o Wi-Fi e a tela e entra em sono profundo; só volta com o cabo ou com o botêo |
 
 - **O aviso funciona sem rede.** As frases de bateria sêo WAVs gravados uma vez pelo Chatterbox local
-  (inemavox, rota `/api/jobs/tts/upload`), guardados no flash do chaveiro. Valem para os três cérebros.
+  (ARCKHÉvox, rota `/api/jobs/tts/upload`), guardados no flash do chaveiro. Valem para os três cérebros.
 - Na B, o chaveiro pode mandar o nível no cabeçalho `X-Bateria` (o servidor de hoje ignora; usar exige mudar o
   outro projeto, só com o Nei). Serve para o servidor dar respostas mais curtas com a bateria baixa.
 - Economia: tela apaga após 30 s em PRONTO; Wi-Fi em modo de economia entre conversas; sono profundo depois de

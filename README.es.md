@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Robot Llavero](guia/assets/banner-es.jpg)](https://inematds.github.io/robo-chaveiro/guia/es/)
+[![Robot Llavero](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 ## Qué es
 
@@ -10,14 +10,14 @@ Este es un proyecto abierto para transformar una plaquita con pantalla de 1,54" 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/robo-chaveiro/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=735cjrp4KiM · Short: https://youtube.com/shorts/sbQqWAy1ByE
 
 ## Más detalles
 
 La placa es la SpotPear ESP32-S3 1,54" (probablemente «muma», versión «emo»), comprada en AliExpress el 15/11/2026 por R$ 132,14. El «cerebro» de casa es el servidor que ya funciona en
-[robo-cores3-lite](https://github.com/inematds/robo-cores3-lite) (opción B): Whisper → `claude -p` mediante la suscripción → voz Chatterbox. También se diseñaron el cerebro A1 (directamente con OpenRouter) y el A2 (servidor como puente), para usarlo lejos de casa; el aviso de batería baja, el panel de los padres y cuerpos de animales con el llavero como rostro. Nada de esto está implementado y no se llamó a ninguna API.
+[robo-cores3-lite](https://github.com/linnoff88-dev/robo-cores3-lite) (opción B): Whisper → `claude -p` mediante la suscripción → voz Chatterbox. También se diseñaron el cerebro A1 (directamente con OpenRouter) y el A2 (servidor como puente), para usarlo lejos de casa; el aviso de batería baja, el panel de los padres y cuerpos de animales con el llavero como rostro. Nada de esto está implementado y no se llamó a ninguna API.
 
 **Estado al 15/11/2026: solo la definición. La placa está en camino; no hay firmware.**
 
@@ -51,8 +51,8 @@ Leyenda: 🧠 sesión con Nei · ⚙️ comando/script · 🤖 `claude -p`
 | 13 | Cerebro A (A1 directo o A2 como puente), solo con autorización escrita de Nei | [PLANO.md](PLANO.md), F3b | 🧠 | no: solo diseño |
 | 14 | Opcionales (cambio automático, túnel, espera, palabra de activación, guía) | [PLANO.md](PLANO.md), F4 | 🧠 | no |
 | 15 | Guía PT/EN/ES en GitHub Pages | skill `projetos-landing-guia` | 🧠 | sí — [PUBLICACAO.md](PUBLICACAO.md) |
-| 16 | Portal inema.club, inemabuscas y catálogo PRO | skill `atualiza-portal` | 🧠 | consultar [PUBLICACAO.md](PUBLICACAO.md) |
-| 17 | Tema en el grupo INEMA.ROBOT de Telegram + MENU | skill `postar-telegram` | 🧠 | consultar [PUBLICACAO.md](PUBLICACAO.md) |
+| 16 | Portal ARCKHÉ AI, ARCKHÉbuscas y catálogo PRO | skill `atualiza-portal` | 🧠 | consultar [PUBLICACAO.md](PUBLICACAO.md) |
+| 17 | Tema en el grupo ARCKHÉ.ROBOT de Telegram + MENU | skill `postar-telegram` | 🧠 | consultar [PUBLICACAO.md](PUBLICACAO.md) |
 | 18 | Vídeo en el canal lives6 y en la guía | marca `<!-- VIDEO: -->` en la guía | 🧠 | consultar [PUBLICACAO.md](PUBLICACAO.md) |
 
 El único paso con `claude -p` es el 5, que ejecuta el servidor de robo-cores3-lite mediante la suscripción, sin herramientas.
@@ -61,4 +61,4 @@ El único paso con `claude -p` es el 5, que ejecuta el servidor de robo-cores3-l
 
 - Ninguna API externa sin autorización explícita de Nei. Esto incluye la nube de XiaoZhi del firmware de fábrica.
 - Claude solo mediante la suscripción (`claude -p`).
-- Repo público `inematds/robo-chaveiro` desde el 15/11/2026 (por orden de Nei: publicarlo en el portal, en INEMA.ROBOT y en lives6).
+- Repo público `linnoff88-dev/robo-chaveiro` desde el 15/11/2026 (por orden de Nei: publicarlo en el portal, en ARCKHÉ.ROBOT y en lives6).

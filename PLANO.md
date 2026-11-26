@@ -61,7 +61,7 @@ O tempo do botêo solto até o primeiro som vai para uma tabela `MEDIDAS.md` nes
 ## F2b — Aviso de bateria acabando
 
 Antes: gerar uma vez as frases de bateria ("estou ficando com sono...", "tchau, vou dormir") pelo Chatterbox local
-(inemavox, `/api/jobs/tts/upload`) e guardá-las no firmware.
+(ARCKHÉvox, `/api/jobs/tts/upload`) e guardá-las no firmware.
 
 Pronto quando:
 

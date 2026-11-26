@@ -7,10 +7,10 @@
 <meta name="description" content="Proyecto abierto: una placa ESP32-S3 de 1,54&quot; se convierte en un llavero que conversa por voz con niños. El cerebro está en el ordenador de casa o, cuando está lejos, en un servicio de IA (OpenRouter, en diseño). Los padres configuran el nombre, los horarios y los límites desde el móvil. Hoy es solo un diseño; la placa está en camino.">
 <meta property="og:title" content="Robot Llavero — un pequeño robot de bolsillo que conversa">
 <meta property="og:description" content="Tu hijo lleva en el bolsillo un pequeño robot que conversa con él, y tú decides cuándo y de qué hablar.">
-<meta property="og:image" content="https://inematds.github.io/robo-chaveiro/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/robo-chaveiro/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/robo-chaveiro/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/robo-chaveiro/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -47,8 +47,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -133,9 +133,9 @@
   <a class="brand" href="#top"><span class="emoji">🔑</span> Robot Llavero</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#ideia">La idea</a>
@@ -146,7 +146,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/robo-chaveiro" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/robo-chaveiro" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -159,7 +159,7 @@
       <p class="lead">Quieres que el niño converse con una IA sin darle el celular, y sin perder el control de lo que escucha. El <strong>Robot Llavero</strong> es una pequeña placa de R$ 132 (sin envío), del tamaño de un llavero, con pantalla y voz, que responde hablando. El diseño prevé que los padres elijan el nombre, la voz, los horarios y el tiempo diario. Hoy es solo un proyecto: la placa todavía no ha llegado.</p>
       <div class="cta">
         <a class="btn" href="#video">Entiéndelo en 2 minutos</a>
-        <a class="btn ghost" href="https://github.com/inematds/robo-chaveiro" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/robo-chaveiro" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-es.jpg" alt="Banner: Robot llavero. Conversa por voz con el niño, con los padres al mando"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Ilustración. La placa todavía no ha llegado: no se ha grabado nada en ella.</figcaption></figure>
@@ -197,7 +197,7 @@
   <h2>Lo que está listo y lo que solo está diseñado</h2>
   <p class="sub">Situación al 15/11/2026. Sin promesas: solo lo que se ha hecho.</p>
   <div class="grid g3">
-    <div class="card"><span class="st ok">✓ Listo (en el proyecto hermano)</span><h3>El servidor doméstico</h3><p>El cerebro doméstico es el del <a href="https://inematds.github.io/robo-cores3-lite/guia/" target="_blank" rel="noopener">Robot CoreS3 Lite</a>, ya probado con grabaciones: se midieron entre 6,8 y 7,6 s hasta el primer sonido de respuesta, con los modelos cargados. El llavero utilizará ese mismo servidor.</p></div>
+    <div class="card"><span class="st ok">✓ Listo (en el proyecto hermano)</span><h3>El servidor doméstico</h3><p>El cerebro doméstico es el del <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Robot CoreS3 Lite</a>, ya probado con grabaciones: se midieron entre 6,8 y 7,6 s hasta el primer sonido de respuesta, con los modelos cargados. El llavero utilizará ese mismo servidor.</p></div>
     <div class="card"><span class="st meio">◐ Comprada, en camino</span><h3>La placa</h3><p>SpotPear ESP32-S3 de 1,54", probablemente el modelo «muma», comprada por R$ 132,14 el 15/11/2026. El modelo exacto, la batería y los pines de sonido solo se confirmarán cuando la tengamos en mano.</p></div>
     <div class="card"><span class="st papel">○ Solo en el papel</span><h3>Programa de la placa, panel y aviso de batería</h3><p>El programa de la placa, el panel de los padres, el aviso de batería y el acceso por internet están diseñados, con un criterio de finalización para cada uno. Todavía no se ha escrito nada de eso.</p></div>
   </div>
@@ -248,7 +248,7 @@
     <figure class="card" style="margin:0;padding:10px"><img src="../assets/corpos/07-orbe-robo.jpg" alt="Pequeño robot de sobremesa impreso con el llavero como cara" loading="lazy" style="width:100%;border-radius:10px"><figcaption><strong>Orbe Robô</strong> · soporte impreso</figcaption></figure>
     <figure class="card" style="margin:0;padding:10px"><img src="../assets/corpos/08-ipe-miudo.jpg" alt="Arbolito de madera y fieltro con el llavero como cara" loading="lazy" style="width:100%;border-radius:10px"><figcaption><strong>Ipê Miúdo</strong> · madera y fieltro</figcaption></figure>
   </div>
-  <p class="nota">Reglas comunes: sin imanes, sin ojos de plástico ni piezas que puedan desprenderse; el altavoz y el micrófono deben tener una salida libre; los botones y el puerto de carga deben ser accesibles, y el llavero debe poder sacarse del cuerpo para cargarlo. Las propuestas, con la investigación y los enlaces, están en <a href="https://github.com/inematds/robo-chaveiro/blob/main/ideias/corpos/PROPOSTAS.md" target="_blank" rel="noopener">ideias/corpos/PROPOSTAS.md</a> (en portugués).</p>
+  <p class="nota">Reglas comunes: sin imanes, sin ojos de plástico ni piezas que puedan desprenderse; el altavoz y el micrófono deben tener una salida libre; los botones y el puerto de carga deben ser accesibles, y el llavero debe poder sacarse del cuerpo para cargarlo. Las propuestas, con la investigación y los enlaces, están en <a href="https://github.com/linnoff88-dev/robo-chaveiro/blob/main/ideias/corpos/PROPOSTAS.md" target="_blank" rel="noopener">ideias/corpos/PROPOSTAS.md</a> (en portugués).</p>
 </div></section>
 
 <div id="tecnico" class="techhead"><div class="wrap">
@@ -265,8 +265,8 @@
   <p class="sub">Todo está en el repositorio, en portugués: la definición, el plan por fases con criterios de finalización y las ideas para las carcasas.</p>
   <div class="grid g3">
     <div class="card"><h3>🟩 SpotPear ESP32-S3 de 1,54" (probablemente «muma»)</h3><p>ESP32-S3 con wifi de 2,4 GHz, 16 MB de memoria flash y 8 MB de PSRAM; pantalla de 240 × 240 (ST7789), táctil solo en la versión «Touch»; micrófono y altavoz; botones de encendido y BOOT; carga por USB-C. Sin cámara. Datos de la ficha técnica y la wiki de SpotPear, todavía sin comprobar en la placa.</p></div>
-    <div class="card"><h3>🖥️ Servidor del proyecto hermano</h3><p>El <a href="https://github.com/inematds/robo-cores3-lite" target="_blank" rel="noopener">robo-cores3-lite</a>, puerto 8770, se usa tal cual, con el encabezado <code>X-Robo-Id: chaveiro-1</code>. Este proyecto no copia su código.</p></div>
-    <div class="card"><h3>📄 Diseño completo</h3><p><a href="https://github.com/inematds/robo-chaveiro/blob/main/DEFINICAO.md" target="_blank" rel="noopener">DEFINICAO.md</a> (en portugués) describe la placa (sección 2), los tres cerebros (4), el uso fuera de casa (5), la batería (7), los niños (9), el panel de los padres (13) y las carcasas (14).</p></div>
+    <div class="card"><h3>🖥️ Servidor del proyecto hermano</h3><p>El <a href="https://github.com/linnoff88-dev/robo-cores3-lite" target="_blank" rel="noopener">robo-cores3-lite</a>, puerto 8770, se usa tal cual, con el encabezado <code>X-Robo-Id: chaveiro-1</code>. Este proyecto no copia su código.</p></div>
+    <div class="card"><h3>📄 Diseño completo</h3><p><a href="https://github.com/linnoff88-dev/robo-chaveiro/blob/main/DEFINICAO.md" target="_blank" rel="noopener">DEFINICAO.md</a> (en portugués) describe la placa (sección 2), los tres cerebros (4), el uso fuera de casa (5), la batería (7), los niños (9), el panel de los padres (13) y las carcasas (14).</p></div>
   </div>
 </div></section>
 
@@ -290,7 +290,7 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Requisitos previos</span>
   <h2>Qué necesitas</h2>
-  <p class="sub">Para el cerebro doméstico hacen falta los mismos requisitos previos que en el proyecto hermano (Linux con tarjeta gráfica NVIDIA, inemavox y suscripción a Claude). Se explican en la <a href="https://inematds.github.io/robo-cores3-lite/guia/#pre" target="_blank" rel="noopener">guía del Robot CoreS3 Lite</a>.</p>
+  <p class="sub">Para el cerebro doméstico hacen falta los mismos requisitos previos que en el proyecto hermano (Linux con tarjeta gráfica NVIDIA, ARCKHÉvox y suscripción a Claude). Se explican en la <a href="https://linnoff88-dev.github.io/arckhe-/guia/#pre" target="_blank" rel="noopener">guía del Robot CoreS3 Lite</a>.</p>
   <div class="grid g2">
     <div class="card"><h3>La placa</h3><p>SpotPear ESP32-S3 de 1,54" con funda. La primera vez, enciéndela sin configurar el wifi del programa de fábrica.</p></div>
     <div class="card"><h3>arduino-cli</h3><p>La herramienta de línea de comandos de Arduino, con el paquete <code>esp32:esp32</code>. La placa que se elegirá en el compilador se definirá cuando tengamos la placa en mano.</p><pre><span class="k">arduino-cli</span> version</pre></div>
@@ -305,13 +305,13 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Descargar los dos proyectos</h3>
     <p>Este, que contiene el diseño, y el hermano, que contiene el servidor.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/robo-chaveiro</span>
-<span class="k">git clone</span> <span class="s">https://github.com/inematds/robo-cores3-lite</span></pre>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-chaveiro</span>
+<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-cores3-lite</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Iniciar el servidor doméstico</h3>
-    <p>Crea la configuración: sustituye <code>ROBO_TOKEN</code> por un texto largo y apunta <code>VOZ_REF</code> a un archivo WAV corto con la voz que imitará el robot. Los requisitos previos (inemavox, entorno de Python y Claude Code) están en la <a href="https://inematds.github.io/robo-cores3-lite/guia/#pre" target="_blank" rel="noopener">guía del proyecto hermano</a>. Después, inicia el servidor en el puerto 8770.</p>
+    <p>Crea la configuración: sustituye <code>ROBO_TOKEN</code> por un texto largo y apunta <code>VOZ_REF</code> a un archivo WAV corto con la voz que imitará el robot. Los requisitos previos (ARCKHÉvox, entorno de Python y Claude Code) están en la <a href="https://linnoff88-dev.github.io/arckhe-/guia/#pre" target="_blank" rel="noopener">guía del proyecto hermano</a>. Después, inicia el servidor en el puerto 8770.</p>
 <pre><span class="k">cd</span> robo-cores3-lite
 <span class="k">cp</span> servidor/env.exemplo servidor/.env
 <span class="k">nano</span> servidor/.env   <span class="c"># ROBO_TOKEN e VOZ_REF</span>
@@ -335,7 +335,7 @@
 <section id="roadmap"><div class="wrap">
   <span class="chip">Hoja de ruta</span>
   <h2>Las fases, cada una con criterios de finalización</h2>
-  <p class="sub">El plan completo, con el comando o la medición para comprobar cada criterio, está en <a href="https://github.com/inematds/robo-chaveiro/blob/main/PLANO.md" target="_blank" rel="noopener">PLANO.md</a> (en portugués).</p>
+  <p class="sub">El plan completo, con el comando o la medición para comprobar cada criterio, está en <a href="https://github.com/linnoff88-dev/robo-chaveiro/blob/main/PLANO.md" target="_blank" rel="noopener">PLANO.md</a> (en portugués).</p>
   <div class="phase"><div class="tag">F0</div><div class="d"><strong>Llega la placa y se enciende</strong><span>En curso: comprada el 15/11/2026, todavía en camino.</span></div></div>
   <div class="phase"><div class="tag">F1</div><div class="d"><strong>Graba y envía al servidor</strong><span>Localizar en el esquema los pines del sonido y la batería; mantener pulsado BOOT para hablar.</span></div></div>
   <div class="phase"><div class="tag">F2</div><div class="d"><strong>Reproduce la respuesta</strong><span>Cinco preguntas seguidas, pantalla de error sin reiniciar y autonomía de la batería medida.</span></div></div>
@@ -352,8 +352,8 @@
   <div class="wrap">
     <div class="pill">SpotPear ESP32-S3 de 1,54"</div><div class="pill">ESP32-S3 · Arduino</div><div class="pill">servidor robo-cores3-lite</div><div class="pill">claude -p (suscripción)</div><div class="pill">OpenRouter (diseño)</div>
     <p style="margin-top:18px">Robot Llavero · proyecto abierto de investigación y educación ·
-      <a href="https://github.com/inematds/robo-chaveiro">inematds/robo-chaveiro</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/robo-chaveiro">linnoff88-dev/robo-chaveiro</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

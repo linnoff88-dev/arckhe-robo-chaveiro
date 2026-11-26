@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![RobêÂ´ Chaveiro](guia/assets/banner.jpg)](https://inematds.github.io/robo-chaveiro/guia/)
+[![RobêÂ´ Chaveiro](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## O que êÂ©
 
@@ -20,7 +20,7 @@ projeto no papel e o servidor de casa, que jêÂ¡ funciona num projeto irmê�
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/robo-chaveiro/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=735cjrp4KiM êÂ· Short: https://youtube.com/shorts/sbQqWAy1ByE
 
@@ -28,7 +28,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/robo-chave
 
 A placa êÂ© a SpotPear ESP32-S3 1,54" (provêÂ¡vel "muma", versêÂ£o "emo"), comprada no AliExpress em 15/11/2026 por
 R$ 132,14. O "cêÂ©rebro" de casa êÂ© o servidor que jêÂ¡ funciona no
-[robo-cores3-lite](https://github.com/inematds/robo-cores3-lite) (opêÂ§êÂ£o B): Whisper ê¢â â `claude -p` pela
+[robo-cores3-lite](https://github.com/linnoff88-dev/robo-cores3-lite) (opêÂ§êÂ£o B): Whisper ê¢â â `claude -p` pela
 assinatura ê¢â â voz Chatterbox. Desenhados tambêÂ©m: cêÂ©rebro A1 (direto no OpenRouter) e A2 (servidor como ponte),
 para usar longe de casa, o aviso de bateria acabando, o painel dos pais e corpos de bicho com o chaveiro como
 rosto. Nada disso estêÂ¡ implementado, e nenhuma API foi chamada.
@@ -65,8 +65,8 @@ Legenda: ê°Å¸Â§Â  sessêÂ£o com o Nei êÂ· ê¢Å¡â¢ê¯Â�
 | 13 | CêÂ©rebro A (A1 direto ou A2 ponte), sêÂ³ com autorizaêÂ§êÂ£o escrita do Nei | [PLANO.md](PLANO.md), F3b | ê°Å¸Â§Â  | nêÂ£o: sêÂ³ desenho |
 | 14 | Opcionais (troca automêÂ¡tica, têÂºnel, espera, palavra de ativaêÂ§êÂ£o, guia) | [PLANO.md](PLANO.md), F4 | ê°Å¸Â§Â  | nêÂ£o |
 | 15 | Guia PT/EN/ES no GitHub Pages | skill `projetos-landing-guia` | ê°Å¸Â§Â  | sim ê¢â¬â [PUBLICACAO.md](PUBLICACAO.md) |
-| 16 | Portal inema.club, inemabuscas e catêÂ¡logo PRO | skill `atualiza-portal` | ê°Å¸Â§Â  | ver [PUBLICACAO.md](PUBLICACAO.md) |
-| 17 | TêÂ³pico no grupo INEMA.ROBOT do Telegram + MENU | skill `postar-telegram` | ê°Å¸Â§Â  | ver [PUBLICACAO.md](PUBLICACAO.md) |
+| 16 | Portal ARCKHÉ AI, ARCKHÉbuscas e catêÂ¡logo PRO | skill `atualiza-portal` | ê°Å¸Â§Â  | ver [PUBLICACAO.md](PUBLICACAO.md) |
+| 17 | TêÂ³pico no grupo ARCKHÉ.ROBOT do Telegram + MENU | skill `postar-telegram` | ê°Å¸Â§Â  | ver [PUBLICACAO.md](PUBLICACAO.md) |
 | 18 | VêÂ­deo no canal lives6 e no guia | marca `<!-- VIDEO: -->` no guia | ê°Å¸Â§Â  | ver [PUBLICACAO.md](PUBLICACAO.md) |
 
 O êÂºnico passo com `claude -p` êÂ© o 5, feito pelo servidor do robo-cores3-lite, pela assinatura, sem ferramentas.
@@ -75,7 +75,7 @@ O êÂºnico passo com `claude -p` êÂ© o 5, feito pelo servidor do robo-c
 
 - Nenhuma API externa sem autorizaêÂ§êÂ£o explêÂ­cita do Nei. Isso inclui a nuvem do XiaoZhi do firmware de fêÂ¡brica.
 - Claude sêÂ³ pela assinatura (`claude -p`).
-- Repo pêÂºblico `inematds/robo-chaveiro` desde 15/11/2026 (ordem do Nei: publicar no portal, no INEMA.ROBOT e no lives6).
+- Repo pêÂºblico `linnoff88-dev/robo-chaveiro` desde 15/11/2026 (ordem do Nei: publicar no portal, no ARCKHÉ.ROBOT e no lives6).
 
 ---
 

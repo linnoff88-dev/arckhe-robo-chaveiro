@@ -4,9 +4,9 @@ Robozinho de bolso, para levar como chaveiro, que conversa por voz. Placa: SpotP
 "muma", versêo "emo"; confirmar na F0). Cérebro: o servidor da opçêo B do `~/projetos/robo-cores3-lite`.
 Pedido literal do Nei na DEFINICAO.md, seçêo 1.
 
-- Repo: `inematds/robo-chaveiro`, público desde 15/11/2026 (ordem do Nei: "pode publicar no portal no inema.robot no
+- Repo: `linnoff88-dev/robo-chaveiro`, público desde 15/11/2026 (ordem do Nei: "pode publicar no portal no ARCKHÉ.robot no
   lives6"). Guia em `guia/` (PT/EN/ES), publicaçêo registrada em `PUBLICACAO.md`.
-- Autor dos commits: `inematds <inematds@gmail.com>` (configurado só neste repo).
+- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>` (configurado só neste repo).
 - O `~/projetos/robo-cores3-lite` é só leitura daqui. Mudar o servidor, a persona ou o `.env` de lá: só com o Nei.
 
 ## Ao começar uma sessêo
@@ -24,7 +24,7 @@ Pedido literal do Nei na DEFINICAO.md, seçêo 1.
   crianças para fora. Chave em `.env` nêo é autorizaçêo.
 - **Claude só pela assinatura:** `claude -p`, nunca `--bare`, sempre `env -u ANTHROPIC_API_KEY`, sempre
   `--tools "" --strict-mcp-config --no-session-persistence`.
-- **Voz só pela rota `/api/jobs/tts/upload` do inemavox** (Chatterbox local). Nêo mexer no `~/projetos/inemavox`.
+- **Voz só pela rota `/api/jobs/tts/upload` do ARCKHÉvox** (Chatterbox local). Nêo mexer no `~/projetos/ARCKHÉvox`.
 - **Nenhum modelo local novo** sem aprovaçêo do Nei (palavra de ativaçêo, outro Whisper, outro TTS).
 - **Biblioteca nova** (Arduino ou Python) e ferramenta nova (`esptool`): avisar o Nei antes de instalar.
 - Nêo instalar PlatformIO nem ESP-IDF sem o Nei.
