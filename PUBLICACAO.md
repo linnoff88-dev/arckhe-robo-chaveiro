@@ -48,9 +48,9 @@ lives6: em produçêo (cadeia explicavideo; fase 2 pelo vigia continua, msg 4781
 
 ## Vídeo no lives6 (em produçêo)
 
-- Pasta: `~/projetos/explicavideos/textos/robo-chaveiro/` (pedido.txt, regras.md, FATOS.md, roda.sh, CONTINUAR.md).
+- Pasta: `~/projetos/explicavideos/textos/arckhe-robo-chaveiro/` (pedido.txt, regras.md, FATOS.md, roda.sh, CONTINUAR.md).
 - Cadeia `roda.sh` na unit `ev-robo-chaveiro` (iniciada 15/11/2026 02:50): ficha → avatar no estúdio HeyGen → visual →
-  entrega (16:9 e, 1 h depois, o 9:16 no lives6). Andamento: `tail ~/projetos/explicavideos/textos/robo-chaveiro/cadeia.log`.
+  entrega (16:9 e, 1 h depois, o 9:16 no lives6). Andamento: `tail ~/projetos/explicavideos/textos/arckhe-robo-chaveiro/cadeia.log`.
 - Fase 2 (vigia `continua`, nome `ev2-robo-chaveiro`): põe o vídeo no guia (3 idiomas + READMEs), card de vídeo no
   portal e resposta no tópico 3005.
 - lives6: feito 15/11/2026 — 16:9 https://www.youtube.com/watch?v=735cjrp4KiM · 9:16 https://youtube.com/shorts/sbQqWAy1ByE (vídeo no guia PT/EN/ES)
