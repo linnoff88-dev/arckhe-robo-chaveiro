@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Keychain Robot](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Keychain Robot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ This is an open project to turn a small board with a 1.54" screen into a kind of
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=735cjrp4KiM · Short: https://youtube.com/shorts/sbQqWAy1ByE
 

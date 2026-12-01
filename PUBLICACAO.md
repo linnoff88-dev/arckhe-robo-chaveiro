@@ -10,12 +10,12 @@ lives6: em produçêo (cadeia explicavideo; fase 2 pelo vigia continua, msg 4781
 
 | Idioma | URL |
 |---|---|
-| PT | https://linnoff88-dev.github.io/arckhe-/guia/ |
-| EN | https://linnoff88-dev.github.io/arckhe-/guia/en/ |
-| ES | https://linnoff88-dev.github.io/arckhe-/guia/es/ |
+| PT | https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/ |
+| EN | https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/en/ |
+| ES | https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/es/ |
 
 - As três responderam 200 em 15/11/2026 (e a raiz, que redireciona para `guia/`).
-- Repo: https://github.com/linnoff88-dev/robo-chaveiro (público desde 15/11/2026).
+- Repo: https://github.com/linnoff88-dev/arckhe-robo-chaveiro (público desde 15/11/2026).
 - O guia tem a marca `<!-- VIDEO: entra o explicavideo do projeto quando publicado -->` nos 3 idiomas, logo
   depois do `#resumo`: o vídeo do lives6 entra ali (e uma linha "🎬 Vídeo:" nos 3 READMEs).
 - Revisor independente: 1ª rodada reprovado (6), 2ª aprovado (8); as correções das duas entraram. Notas em

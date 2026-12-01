@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Robot Llavero](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Robot Llavero](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ Este es un proyecto abierto para transformar una plaquita con pantalla de 1,54" 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=735cjrp4KiM · Short: https://youtube.com/shorts/sbQqWAy1ByE
 

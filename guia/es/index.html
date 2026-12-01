@@ -1,37 +1,38 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Robot Llavero — un pequeño robot de bolsillo que conversa con niños, con los padres al mando</title>
 <meta name="description" content="Proyecto abierto: una placa ESP32-S3 de 1,54&quot; se convierte en un llavero que conversa por voz con niños. El cerebro está en el ordenador de casa o, cuando está lejos, en un servicio de IA (OpenRouter, en diseño). Los padres configuran el nombre, los horarios y los límites desde el móvil. Hoy es solo un diseño; la placa está en camino.">
 <meta property="og:title" content="Robot Llavero — un pequeño robot de bolsillo que conversa">
 <meta property="og:description" content="Tu hijo lleva en el bolsillo un pequeño robot que conversa con él, y tú decides cuándo y de qué hablar.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/assets/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ok:#7CE0C6; --warm:#F2B45C; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ok:#6C67BD; --warm:#AA85B1; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#0E6B55; --warm:#8F520A; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -95,7 +96,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -146,7 +147,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/robo-chaveiro" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-robo-chaveiro" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -159,17 +160,17 @@
       <p class="lead">Quieres que el niño converse con una IA sin darle el celular, y sin perder el control de lo que escucha. El <strong>Robot Llavero</strong> es una pequeña placa de R$ 132 (sin envío), del tamaño de un llavero, con pantalla y voz, que responde hablando. El diseño prevé que los padres elijan el nombre, la voz, los horarios y el tiempo diario. Hoy es solo un proyecto: la placa todavía no ha llegado.</p>
       <div class="cta">
         <a class="btn" href="#video">Entiéndelo en 2 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/robo-chaveiro" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-robo-chaveiro" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: Robot llavero. Conversa por voz con el niño, con los padres al mando"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Ilustración. La placa todavía no ha llegado: no se ha grabado nada en ella.</figcaption></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Robot llavero. Conversa por voz con el niño, con los padres al mando"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Ilustración. La placa todavía no ha llegado: no se ha grabado nada en ella.</figcaption></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
   <p>Este es un proyecto abierto para convertir una pequeña placa con pantalla de 1,54" en una especie de mascota de bolsillo que conversa por voz: el niño mantiene pulsado un botón, habla y el dispositivo responde en voz alta, con una cara de ojos grandes en la pantalla. «Piensa» de una de estas tres maneras: mediante el ordenador de casa, directamente en un servicio de IA en internet (OpenRouter) o a través del ordenador de casa, que reenvía la solicitud a ese servicio. Los padres lo configurarán todo desde el móvil. Hoy existen el diseño sobre el papel y el servidor doméstico, que ya funciona en un proyecto hermano; la placa y su programa todavía no.</p>
-  <figure><img src="../assets/banner-grade-es.jpg" alt="Banner con seis tarjetas: conversación por voz, servidor doméstico o API, aviso de batería, panel de padres, carcasas de animales, proyecto abierto" loading="lazy"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Ilustración: el muñeco metálico es decorativo. El llavero real es la placa cuadrada verde con la pantalla que muestra una cara, en la imagen de arriba.</figcaption></figure>
+  <figure><img src="../assets/../capa/capa.png" alt="Banner con seis tarjetas: conversación por voz, servidor doméstico o API, aviso de batería, panel de padres, carcasas de animales, proyecto abierto" loading="lazy"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Ilustración: el muñeco metálico es decorativo. El llavero real es la placa cuadrada verde con la pantalla que muestra una cara, en la imagen de arriba.</figcaption></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -197,7 +198,7 @@
   <h2>Lo que está listo y lo que solo está diseñado</h2>
   <p class="sub">Situación al 15/11/2026. Sin promesas: solo lo que se ha hecho.</p>
   <div class="grid g3">
-    <div class="card"><span class="st ok">✓ Listo (en el proyecto hermano)</span><h3>El servidor doméstico</h3><p>El cerebro doméstico es el del <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Robot CoreS3 Lite</a>, ya probado con grabaciones: se midieron entre 6,8 y 7,6 s hasta el primer sonido de respuesta, con los modelos cargados. El llavero utilizará ese mismo servidor.</p></div>
+    <div class="card"><span class="st ok">✓ Listo (en el proyecto hermano)</span><h3>El servidor doméstico</h3><p>El cerebro doméstico es el del <a href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/" target="_blank" rel="noopener">Robot CoreS3 Lite</a>, ya probado con grabaciones: se midieron entre 6,8 y 7,6 s hasta el primer sonido de respuesta, con los modelos cargados. El llavero utilizará ese mismo servidor.</p></div>
     <div class="card"><span class="st meio">◐ Comprada, en camino</span><h3>La placa</h3><p>SpotPear ESP32-S3 de 1,54", probablemente el modelo «muma», comprada por R$ 132,14 el 15/11/2026. El modelo exacto, la batería y los pines de sonido solo se confirmarán cuando la tengamos en mano.</p></div>
     <div class="card"><span class="st papel">○ Solo en el papel</span><h3>Programa de la placa, panel y aviso de batería</h3><p>El programa de la placa, el panel de los padres, el aviso de batería y el acceso por internet están diseñados, con un criterio de finalización para cada uno. Todavía no se ha escrito nada de eso.</p></div>
   </div>
@@ -290,7 +291,7 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Requisitos previos</span>
   <h2>Qué necesitas</h2>
-  <p class="sub">Para el cerebro doméstico hacen falta los mismos requisitos previos que en el proyecto hermano (Linux con tarjeta gráfica NVIDIA, ARCKHÉvox y suscripción a Claude). Se explican en la <a href="https://linnoff88-dev.github.io/arckhe-/guia/#pre" target="_blank" rel="noopener">guía del Robot CoreS3 Lite</a>.</p>
+  <p class="sub">Para el cerebro doméstico hacen falta los mismos requisitos previos que en el proyecto hermano (Linux con tarjeta gráfica NVIDIA, ARCKHÉvox y suscripción a Claude). Se explican en la <a href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/#pre" target="_blank" rel="noopener">guía del Robot CoreS3 Lite</a>.</p>
   <div class="grid g2">
     <div class="card"><h3>La placa</h3><p>SpotPear ESP32-S3 de 1,54" con funda. La primera vez, enciéndela sin configurar el wifi del programa de fábrica.</p></div>
     <div class="card"><h3>arduino-cli</h3><p>La herramienta de línea de comandos de Arduino, con el paquete <code>esp32:esp32</code>. La placa que se elegirá en el compilador se definirá cuando tengamos la placa en mano.</p><pre><span class="k">arduino-cli</span> version</pre></div>
@@ -305,13 +306,13 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Descargar los dos proyectos</h3>
     <p>Este, que contiene el diseño, y el hermano, que contiene el servidor.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-chaveiro</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-robo-chaveiro</span>
 <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-cores3-lite</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Iniciar el servidor doméstico</h3>
-    <p>Crea la configuración: sustituye <code>ROBO_TOKEN</code> por un texto largo y apunta <code>VOZ_REF</code> a un archivo WAV corto con la voz que imitará el robot. Los requisitos previos (ARCKHÉvox, entorno de Python y Claude Code) están en la <a href="https://linnoff88-dev.github.io/arckhe-/guia/#pre" target="_blank" rel="noopener">guía del proyecto hermano</a>. Después, inicia el servidor en el puerto 8770.</p>
+    <p>Crea la configuración: sustituye <code>ROBO_TOKEN</code> por un texto largo y apunta <code>VOZ_REF</code> a un archivo WAV corto con la voz que imitará el robot. Los requisitos previos (ARCKHÉvox, entorno de Python y Claude Code) están en la <a href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/#pre" target="_blank" rel="noopener">guía del proyecto hermano</a>. Después, inicia el servidor en el puerto 8770.</p>
 <pre><span class="k">cd</span> robo-cores3-lite
 <span class="k">cp</span> servidor/env.exemplo servidor/.env
 <span class="k">nano</span> servidor/.env   <span class="c"># ROBO_TOKEN e VOZ_REF</span>
@@ -352,7 +353,7 @@
   <div class="wrap">
     <div class="pill">SpotPear ESP32-S3 de 1,54"</div><div class="pill">ESP32-S3 · Arduino</div><div class="pill">servidor robo-cores3-lite</div><div class="pill">claude -p (suscripción)</div><div class="pill">OpenRouter (diseño)</div>
     <p style="margin-top:18px">Robot Llavero · proyecto abierto de investigación y educación ·
-      <a href="https://github.com/linnoff88-dev/robo-chaveiro">linnoff88-dev/robo-chaveiro</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-robo-chaveiro">linnoff88-dev/robo-chaveiro</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

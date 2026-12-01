@@ -1,37 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Keychain Robot — a pocket-sized robot that talks with your child, with parents in control</title>
 <meta name="description" content="Open project: a 1.54&quot; ESP32-S3 board becomes a keychain that talks with children by voice. Its brain runs on a home computer or, away from home, through an AI service (OpenRouter, planned). Parents set its name, schedule, and limits from a phone. Today it’s a design; the board is on its way.">
 <meta property="og:title" content="Keychain Robot — a pocket-sized robot that talks">
 <meta property="og:description" content="Your child carries a pocket-sized robot that talks with them, and you decide when and what about.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/assets/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ok:#7CE0C6; --warm:#F2B45C; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ok:#6C67BD; --warm:#AA85B1; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#0E6B55; --warm:#8F520A; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -95,7 +96,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -146,7 +147,7 @@
     <a class="sec" href="#tecnico">Kit (technical)</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/robo-chaveiro" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-robo-chaveiro" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -159,17 +160,17 @@
       <p class="lead">You want your child to talk with an AI without handing them a phone, and without losing control over what they hear. The <strong>Keychain Robot</strong> is a R$132 board (shipping not included) with a screen and voice, about the size of a keychain, that responds aloud. The design lets parents choose its name, voice, schedule, and daily time limit. Today it’s only a project: the board hasn’t arrived yet.</p>
       <div class="cta">
         <a class="btn" href="#video">Understand it in 2 minutes</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/robo-chaveiro" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-robo-chaveiro" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Keychain Robot. Talks with the child by voice, with parents in control"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork. The board hasn’t arrived yet; nothing has been flashed onto it.</figcaption></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Keychain Robot. Talks with the child by voice, with parents in control"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork. The board hasn’t arrived yet; nothing has been flashed onto it.</figcaption></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In brief</span>
   <p>This is an open project to turn a small board with a 1.54" screen into a kind of pocket pet that talks by voice: the child holds a button, speaks, and it replies aloud, showing a big-eyed face on the screen. It “thinks” in one of three ways: through a home computer, directly through an AI service on the internet (OpenRouter), or through the home computer relaying to that service. Parents will configure everything from a phone. Today, the design and a home server already working in a sibling project exist; the board and its firmware do not yet.</p>
-  <figure><img src="../assets/banner-grade-en.jpg" alt="Banner with six cards: voice conversation, home server or API, battery warning, parent dashboard, animal bodies, open project" loading="lazy"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork: the little metal figure is decoration. The real keychain is the small green square board with a face screen, shown in the image above.</figcaption></figure>
+  <figure><img src="../assets/../capa/capa.png" alt="Banner with six cards: voice conversation, home server or API, battery warning, parent dashboard, animal bodies, open project" loading="lazy"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork: the little metal figure is decoration. The real keychain is the small green square board with a face screen, shown in the image above.</figcaption></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -197,7 +198,7 @@
   <h2>What’s ready and what’s still just a design</h2>
   <p class="sub">Status as of 11/15/2026. No promises: only what has been done.</p>
   <div class="grid g3">
-    <div class="card"><span class="st ok">✓ Ready (in the sibling project)</span><h3>The home server</h3><p>The home brain is the one from <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Robô CoreS3 Lite</a>, already tested with recordings: 6.8 to 7.6 seconds measured until the first sound of the response, with the models loaded. The keychain will use the same server.</p></div>
+    <div class="card"><span class="st ok">✓ Ready (in the sibling project)</span><h3>The home server</h3><p>The home brain is the one from <a href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/" target="_blank" rel="noopener">Robô CoreS3 Lite</a>, already tested with recordings: 6.8 to 7.6 seconds measured until the first sound of the response, with the models loaded. The keychain will use the same server.</p></div>
     <div class="card"><span class="st meio">◐ Purchased, on the way</span><h3>The board</h3><p>SpotPear ESP32-S3 1.54", probably the “muma” model, purchased for R$132.14 on 11/15/2026. The exact model, battery, and audio pins will only be confirmed once it’s in hand.</p></div>
     <div class="card"><span class="st papel">○ Design only</span><h3>Board firmware, dashboard, and battery warning</h3><p>The board firmware, parent dashboard, battery warning, and online connection are designed, with a completion criterion for each. None of them has been written yet.</p></div>
   </div>
@@ -290,7 +291,7 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Prerequisites</span>
   <h2>What you need</h2>
-  <p class="sub">For the home brain, the same prerequisites as the sibling project (Linux with an NVIDIA graphics card, ARCKHÉvox, Claude subscription). They’re explained in the <a href="https://linnoff88-dev.github.io/arckhe-/guia/#pre" target="_blank" rel="noopener">Robô CoreS3 Lite guide</a>.</p>
+  <p class="sub">For the home brain, the same prerequisites as the sibling project (Linux with an NVIDIA graphics card, ARCKHÉvox, Claude subscription). They’re explained in the <a href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/#pre" target="_blank" rel="noopener">Robô CoreS3 Lite guide</a>.</p>
   <div class="grid g2">
     <div class="card"><h3>The board</h3><p>SpotPear ESP32-S3 1.54" with a case. The first time, power it on without configuring Wi-Fi for the factory firmware.</p></div>
     <div class="card"><h3>arduino-cli</h3><p>Arduino’s command-line tool, with the <code>esp32:esp32</code> package. The board to select in the compiler will be determined once the board is in hand.</p><pre><span class="k">arduino-cli</span> version</pre></div>
@@ -305,13 +306,13 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download both projects</h3>
     <p>This one, with the design, and its sibling, with the server.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-chaveiro</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-robo-chaveiro</span>
 <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-cores3-lite</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Start the home server</h3>
-    <p>Create the configuration: replace <code>ROBO_TOKEN</code> with a long string and point <code>VOZ_REF</code> to a short WAV file with the voice the robot will imitate. Prerequisites (ARCKHÉvox, Python environment, Claude Code) are in the <a href="https://linnoff88-dev.github.io/arckhe-/guia/#pre" target="_blank" rel="noopener">sibling project guide</a>. Then start the server on port 8770.</p>
+    <p>Create the configuration: replace <code>ROBO_TOKEN</code> with a long string and point <code>VOZ_REF</code> to a short WAV file with the voice the robot will imitate. Prerequisites (ARCKHÉvox, Python environment, Claude Code) are in the <a href="https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/#pre" target="_blank" rel="noopener">sibling project guide</a>. Then start the server on port 8770.</p>
 <pre><span class="k">cd</span> robo-cores3-lite
 <span class="k">cp</span> servidor/env.exemplo servidor/.env
 <span class="k">nano</span> servidor/.env   <span class="c"># ROBO_TOKEN and VOZ_REF</span>
@@ -352,7 +353,7 @@
   <div class="wrap">
     <div class="pill">SpotPear ESP32-S3 1.54"</div><div class="pill">ESP32-S3 · Arduino</div><div class="pill">robo-cores3-lite server</div><div class="pill">claude -p (subscription)</div><div class="pill">OpenRouter (planned)</div>
     <p style="margin-top:18px">Keychain Robot · open research and education project ·
-      <a href="https://github.com/linnoff88-dev/robo-chaveiro">linnoff88-dev/robo-chaveiro</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-robo-chaveiro">linnoff88-dev/robo-chaveiro</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
