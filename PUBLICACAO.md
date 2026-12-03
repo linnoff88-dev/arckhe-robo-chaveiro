@@ -27,7 +27,7 @@ lives6: em produçêo (cadeia explicavideo; fase 2 pelo vigia continua, msg 4781
 |---|---|
 | NeiMaldaner/portal (ARCKHÉ AI) | `4351030` |
 | linnoff88-dev/ARCKHÉbuscas | `e99681c` |
-| linnoff88-dev/ARCKHÉpro (ARCKHÉpro-mono, catálogo PRO) | `61f0763` |
+| linnoff88-dev/ARCKHÉ AI (ARCKHÉ AI-mono, catálogo PRO) | `61f0763` |
 
 - Card em `communityProjects` (badge Guia), topo de `projectUpdatesData`:
   "robo-chaveiro — robozinho de bolso que conversa com seu filho, com você no controle".
