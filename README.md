@@ -22,7 +22,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 A placa é a SpotPear ESP32-S3 1,54" (provável "muma", versão "emo"), comprada no AliExpress em 15/11/2026 por
 R$ 132,14. O "cérebro" de casa é o servidor que já funciona no
-[robo-cores3-lite](https://github.com/linnoff88-dev/robo-cores3-lite) (opção B): Whisper → `claude -p` pela
+[robo-cores3-lite](https://github.com/linnoff88-dev/arckhe-robo-cores3-lite) (opção B): Whisper → `claude -p` pela
 assinatura → voz Chatterbox. Desenhados também: cérebro A1 (direto no OpenRouter) e A2 (servidor como ponte),
 para usar longe de casa, o aviso de bateria acabando, o painel dos pais e corpos de bicho com o chaveiro como
 rosto. Nada disso está implementado, e nenhuma API foi chamada.

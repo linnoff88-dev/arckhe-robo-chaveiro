@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Robot Llavero](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/es/)
+[![Robot Llavero](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/)](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/es/)
 
 ## Qué es
 
@@ -17,7 +17,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 ## Más detalles
 
 La placa es la SpotPear ESP32-S3 1,54" (probablemente «muma», versión «emo»), comprada en AliExpress el 15/11/2026 por R$ 132,14. El «cerebro» de casa es el servidor que ya funciona en
-[robo-cores3-lite](https://github.com/linnoff88-dev/robo-cores3-lite) (opción B): Whisper → `claude -p` mediante la suscripción → voz Chatterbox. También se diseñaron el cerebro A1 (directamente con OpenRouter) y el A2 (servidor como puente), para usarlo lejos de casa; el aviso de batería baja, el panel de los padres y cuerpos de animales con el llavero como rostro. Nada de esto está implementado y no se llamó a ninguna API.
+[robo-cores3-lite](https://github.com/linnoff88-dev/arckhe-robo-cores3-lite) (opción B): Whisper → `claude -p` mediante la suscripción → voz Chatterbox. También se diseñaron el cerebro A1 (directamente con OpenRouter) y el A2 (servidor como puente), para usarlo lejos de casa; el aviso de batería baja, el panel de los padres y cuerpos de animales con el llavero como rostro. Nada de esto está implementado y no se llamó a ninguna API.
 
 **Estado al 15/11/2026: solo la definición. La placa está en camino; no hay firmware.**
 

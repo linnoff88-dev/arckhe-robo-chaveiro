@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Keychain Robot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/en/)
+[![Keychain Robot](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/)](https://linnoff88-dev.github.io/arckhe-robo-chaveiro/guia/en/)
 
 ## What it is
 
@@ -16,7 +16,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 
 ## More details
 
-The board is the SpotPear ESP32-S3 1.54" (probably “muma,” “emo” version), purchased on AliExpress on 15/11/2026 for R$ 132,14. The home “brain” is the server that already works in [robo-cores3-lite](https://github.com/linnoff88-dev/robo-cores3-lite) (option B): Whisper → `claude -p` through the subscription → Chatterbox voice. Also designed: brain A1 (directly through OpenRouter) and A2 (server as a bridge), for use away from home; a low-battery warning; the parents’ dashboard; and animal bodies with the keychain as the face. None of this has been implemented, and no API has been called.
+The board is the SpotPear ESP32-S3 1.54" (probably “muma,” “emo” version), purchased on AliExpress on 15/11/2026 for R$ 132,14. The home “brain” is the server that already works in [robo-cores3-lite](https://github.com/linnoff88-dev/arckhe-robo-cores3-lite) (option B): Whisper → `claude -p` through the subscription → Chatterbox voice. Also designed: brain A1 (directly through OpenRouter) and A2 (server as a bridge), for use away from home; a low-battery warning; the parents’ dashboard; and animal bodies with the keychain as the face. None of this has been implemented, and no API has been called.
 
 **Status on 15/11/2026: definition only. Board on the way, no firmware.**
 
