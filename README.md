@@ -59,7 +59,7 @@ Legenda: 🧠 sessão com o Nei · ⚙️ comando/script · 🤖 `claude -p`
 | 13 | Cérebro A (A1 direto ou A2 ponte), só com autorização escrita do Nei | [PLANO.md](PLANO.md), F3b | 🧠 | não: só desenho |
 | 14 | Opcionais (troca automática, túnel, espera, palavra de ativação, guia) | [PLANO.md](PLANO.md), F4 | 🧠 | não |
 | 15 | Guia PT/EN/ES no GitHub Pages | skill `projetos-landing-guia` | 🧠 | sim — [PUBLICACAO.md](PUBLICACAO.md) |
-| 16 | Portal https://linnoff88-dev.github.io/arckhe-robo-chaveiro, arckhebuscas e catálogo PRO | skill `atualiza-portal` | 🧠 | ver [PUBLICACAO.md](PUBLICACAO.md) |
+| 16 | Portal https://linnoff88-dev.github.io/arckhe-robo-chaveiro,/ arckhebuscas e catálogo PRO | skill `atualiza-portal` | 🧠 | ver [PUBLICACAO.md](PUBLICACAO.md) |
 | 17 | Tópico no grupo ARCKHÉ AI.ROBOT do Telegram + MENU | skill `postar-telegram` | 🧠 | ver [PUBLICACAO.md](PUBLICACAO.md) |
 | 18 | Vídeo no canal lives6 e no guia | marca `<!-- VIDEO: -->` no guia | 🧠 | ver [PUBLICACAO.md](PUBLICACAO.md) |
 
